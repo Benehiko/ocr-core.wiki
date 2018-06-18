@@ -11,7 +11,8 @@ Once successful it will read
 > Server started on port 10000
 
 To connect to this server you can do the following:
-`String serverName = "localhost";
+`
+String serverName = "localhost";
         int port = 10000;
 
         Socket socket = new Socket(serverName, port);
