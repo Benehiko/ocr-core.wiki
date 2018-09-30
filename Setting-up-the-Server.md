@@ -4,6 +4,11 @@ This software was designed with an open-source approach in mind. Thus we have fo
 
 Since the server was developed in Java we had to use a wrapper called Tess4J which relies on the C++ header files (which are only accessible by installing tesseract - unfortunately). 
 
+## The Pre-requisite Summary
+
+- Java 8 +
+- Tesseract v4.0 +
+
 ## The Operating System
 
 The operating system is quite important in the success of this software since we had to test the software on a "current" operating system to make provision for as much support as possible and "future proofing". 
@@ -23,12 +28,12 @@ Ensure that the server is on the latest Kernel and software update.
 
 ### Install Pre-requisite Libraries
 
-Install Tesseract:
+#### Install Tesseract:
 
     sudo apt install tesseract-ocr
     sudo apt install libtesseract-dev
 
-Install Git & OcrServer:
+#### Install Git & OcrServer:
 
     sudo apt install git
     sudo apt install maven
